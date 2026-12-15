@@ -1,0 +1,206 @@
+{
+  "version": "RevA",
+  "state": "passed",
+  "errors": [],
+  "files": {
+    "Drill_NPTH_Through.DRL": {
+      "bytes": 233,
+      "sha256": "2f32ed60a99150ca5c084a3eb0fd918d1f2f0b727a8f41a4f6a3303b83eed7d0",
+      "extension": "DRL"
+    },
+    "Drill_PTH_Through.DRL": {
+      "bytes": 668,
+      "sha256": "827f6bb162d4c638698e1f6882a7b2c2517d4b411fd189b22743dd3388d47795",
+      "extension": "DRL"
+    },
+    "Drill_PTH_Through_Via.DRL": {
+      "bytes": 368,
+      "sha256": "088095d5b83f1a2529aa3d6664646bb6e3cc6cb0e1cff5226eaeca28fd388817",
+      "extension": "DRL"
+    },
+    "Gerber_BoardOutlineLayer.GKO": {
+      "bytes": 781,
+      "sha256": "2045610ab13efd4312d766be66ee23d8f2b9a7144bdcadb7b515c281a3cba499",
+      "extension": "GKO"
+    },
+    "Gerber_BottomLayer.GBL": {
+      "bytes": 2264,
+      "sha256": "792826c9b8ce64bf56ee916716b9df5bf009ab8e3336a583d68464991692d8a3",
+      "extension": "GBL"
+    },
+    "Gerber_BottomSilkscreenLayer.GBO": {
+      "bytes": 631,
+      "sha256": "9ef0ff339dd21aacb2e92da1f862b718ce034695d42f769d23ee6fa8f31a78a4",
+      "extension": "GBO"
+    },
+    "Gerber_BottomSolderMaskLayer.GBS": {
+      "bytes": 1401,
+      "sha256": "03caf29276ba86249c8cf01dbae0f6e724b4de82d6a30635d457c7ecd00cc91e",
+      "extension": "GBS"
+    },
+    "Gerber_DocumentLayer.GDL": {
+      "bytes": 4783,
+      "sha256": "97fcc2228cd05b981e81b2364d8922b3f718c8f1eb33c6b70408766c6ed8aca7",
+      "extension": "GDL"
+    },
+    "Gerber_DrillDrawingLayer.GDD": {
+      "bytes": 122157,
+      "sha256": "28a1cae2157c6f8dd3d8ad4e8a7da7a4685243fd022691b1cb3abf01ec457152",
+      "extension": "GDD"
+    },
+    "Gerber_TopLayer.GTL": {
+      "bytes": 4748,
+      "sha256": "2775ea9f85628acff4c8e79a81d0a7ef65aa2dd5f653463230ac9920d11fee2f",
+      "extension": "GTL"
+    },
+    "Gerber_TopPasteMaskLayer.GTP": {
+      "bytes": 4973,
+      "sha256": "7214103ea5ecdc2e8fe89646c7be9cc91d2d224f54855c4f5f61ff4a6e7f6954",
+      "extension": "GTP"
+    },
+    "Gerber_TopSilkscreenLayer.GTO": {
+      "bytes": 15214,
+      "sha256": "fb39fe152fb71ab937ef1fca89d1b6d7b070f325cdabc4284103e47911b66ba4",
+      "extension": "GTO"
+    },
+    "Gerber_TopSolderMaskLayer.GTS": {
+      "bytes": 2213,
+      "sha256": "ecc99ba5c438d1df3208f6f44b8217386cb163c7d3d0c7032d3d84e7b7dc8ba8",
+      "extension": "GTS"
+    },
+    "PCB下单必读.txt": {
+      "bytes": 94,
+      "sha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59",
+      "extension": "TXT"
+    }
+  },
+  "copper": {
+    "GTL": {
+      "flashes_D03": 38,
+      "draws_D01": 78,
+      "endsWithM02": true
+    },
+    "GBL": {
+      "flashes_D03": 22,
+      "draws_D01": 21,
+      "endsWithM02": true
+    }
+  },
+  "outline": {
+    "width_mm": 30.0,
+    "height_mm": 25.0,
+    "draws_D01": 4,
+    "endsWithM02": true
+  },
+  "drills": {
+    "Drill_PTH_Through.DRL": {
+      "unit": "mm",
+      "tools": [
+        {
+          "tool": "T01",
+          "diameter_mm": 0.304998,
+          "holes": 8
+        },
+        {
+          "tool": "T02",
+          "diameter_mm": 0.900024,
+          "holes": 8
+        },
+        {
+          "tool": "T03",
+          "diameter_mm": 0.999998,
+          "holes": 2
+        },
+        {
+          "tool": "T04",
+          "diameter_mm": 1.300023,
+          "holes": 2
+        }
+      ],
+      "totalHoles": 20,
+      "endsWithM30": true
+    },
+    "Drill_PTH_Through_Via.DRL": {
+      "unit": "mm",
+      "tools": [
+        {
+          "tool": "T01",
+          "diameter_mm": 0.304998,
+          "holes": 8
+        }
+      ],
+      "totalHoles": 8,
+      "endsWithM30": true
+    },
+    "Drill_NPTH_Through.DRL": {
+      "unit": "mm",
+      "tools": [
+        {
+          "tool": "T01",
+          "diameter_mm": 2.5,
+          "holes": 2
+        }
+      ],
+      "totalHoles": 2,
+      "endsWithM30": true
+    }
+  },
+  "nativeBom": {
+    "rows": 11,
+    "designators": [
+      "C1",
+      "C2",
+      "C3",
+      "D1",
+      "J1",
+      "R1",
+      "R2",
+      "R3",
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "U1"
+    ]
+  },
+  "pickAndPlace": {
+    "rows": 13,
+    "designators": [
+      "C1",
+      "C2",
+      "C3",
+      "D1",
+      "J1",
+      "R1",
+      "R2",
+      "R3",
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "U1"
+    ]
+  },
+  "projectCopy": {
+    "root": "source",
+    "files": {
+      "source/NE555-BLINK-VALIDATION_RevA.eprj3": {
+        "bytes": 2369,
+        "sha256": "0e219d1112f4dc99239f79507cb8d6ca03797ef3d7218ba937d58f74c66a9776"
+      },
+      "source/pcb/PCB1.epcb2": {
+        "bytes": 266336,
+        "sha256": "4342793b97a57e04944a12d049255f08a04c41b8ff70498dc416cee0f15e1aa8"
+      },
+      "source/sch/Schematic1/P1.esch2": {
+        "bytes": 325850,
+        "sha256": "5a361559fb86d6a58ad8c7d28da387b50a46834f3b8de047f39274b7fdf45073"
+      },
+      "source/sch/Schematic1/Schematic1.ecfg": {
+        "bytes": 308,
+        "sha256": "e795ce55827f20248f5ba60dba6fe95588deac13eb4de2bf9c07b7ed981433dc"
+      }
+    }
+  },
+  "scope": "Independent exported-file structure, geometry, drill and workbook checks; not a manufacturer DFM review or physical test"
+}

@@ -1,0 +1,90 @@
+{
+  "name": "NE555-BLINK-VALIDATION",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-14 11:53:36",
+  "updated_at": "2026-12-14 11:53:36",
+  "content": "NE555 LED flasher Agent validation Rev.A",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "93c3eb2617b679c3",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "d77ed2ef33014df6": {
+        "uuid": "d77ed2ef33014df6",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "1372d1699706b6ec": {
+        "uuid": "1372d1699706b6ec",
+        "name": "Schematic1",
+        "board": "d77ed2ef33014df6",
+        "source": "",
+        "version": "1797222925485",
+        "updateTime": 1797222925485
+      }
+    },
+    "sheets": {
+      "93c3eb2617b679c3": {
+        "uuid": "93c3eb2617b679c3",
+        "title": "P1",
+        "schematic_uuid": "1372d1699706b6ec",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797222925485",
+        "updateTime": 1797222925485
+      }
+    },
+    "pcbs": {
+      "4331d9f9521028cd": {
+        "uuid": "4331d9f9521028cd",
+        "title": "PCB1",
+        "board": "d77ed2ef33014df6",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797223707301",
+        "updateTime": 1797223707301
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "93c3eb2617b679c3",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

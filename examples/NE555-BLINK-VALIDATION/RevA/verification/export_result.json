@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "value": {
+    "gerber": {
+      "name": "NE555-BLINK-VALIDATION_RevA_Gerber",
+      "size": 37605,
+      "path": "D:/AIidea/easyeda-agent/deliveries/NE555-BLINK-VALIDATION/RevA/NE555-BLINK-VALIDATION_RevA_Gerber.zip",
+      "saved": true
+    },
+    "bom": {
+      "name": "NE555-BLINK-VALIDATION_RevA_EDA_BOM.xlsx",
+      "size": 7595,
+      "path": "D:/AIidea/easyeda-agent/deliveries/NE555-BLINK-VALIDATION/RevA/NE555-BLINK-VALIDATION_RevA_EDA_BOM.xlsx",
+      "saved": true
+    },
+    "pickPlace": {
+      "name": "NE555-BLINK-VALIDATION_RevA_PickPlace",
+      "size": 8280,
+      "path": "D:/AIidea/easyeda-agent/deliveries/NE555-BLINK-VALIDATION/RevA/NE555-BLINK-VALIDATION_RevA_PickPlace.xlsx",
+      "saved": true
+    },
+    "flyingProbe": {
+      "name": "NE555-BLINK-VALIDATION_RevA_FlyingProbe",
+      "size": 1084,
+      "path": "D:/AIidea/easyeda-agent/deliveries/NE555-BLINK-VALIDATION/RevA/verification/NE555-BLINK-VALIDATION_RevA_FlyingProbe.txt",
+      "saved": true
+    },
+    "pcbSaved": true
+  },
+  "logs": [],
+  "durationMs": 2681
+}

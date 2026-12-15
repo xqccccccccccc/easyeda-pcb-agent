@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "value": {
+    "project": "NE555-BLINK-VALIDATION_RevA",
+    "projectUuid": "3ffe1558c4d7fc0146b230915981cee1e4eaff0c0d246c82559ed99ddc6eab9a",
+    "schematics": 1,
+    "pcbs": 1,
+    "components": 13,
+    "lines": 99,
+    "vias": 8,
+    "outlines": 1,
+    "drcPassed": true
+  },
+  "logs": [],
+  "durationMs": 7571
+}

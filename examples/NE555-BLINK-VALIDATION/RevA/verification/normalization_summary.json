@@ -1,0 +1,14 @@
+{
+  "components": 13,
+  "pins": 28,
+  "unconnected": 0,
+  "tracks": 99,
+  "vias": 8,
+  "board_mm": [
+    30.000000960000005,
+    25.0000008
+  ],
+  "outlineClosed": true,
+  "pinAuditFailures": 0,
+  "bomRows": 13
+}

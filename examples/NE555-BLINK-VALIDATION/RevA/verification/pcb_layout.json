@@ -1,0 +1,206 @@
+{
+  "ok": true,
+  "value": {
+    "placed": [
+      {
+        "designator": "C1",
+        "expected": [
+          1500,
+          1180,
+          0
+        ],
+        "actual": [
+          1500,
+          1180.0000000000002,
+          0
+        ]
+      },
+      {
+        "designator": "C2",
+        "expected": [
+          1440,
+          1770,
+          90
+        ],
+        "actual": [
+          1440,
+          1770,
+          90
+        ]
+      },
+      {
+        "designator": "C3",
+        "expected": [
+          1700,
+          1800,
+          90
+        ],
+        "actual": [
+          1700,
+          1800,
+          90
+        ]
+      },
+      {
+        "designator": "D1",
+        "expected": [
+          2000,
+          1350,
+          0
+        ],
+        "actual": [
+          2000,
+          1350,
+          0
+        ]
+      },
+      {
+        "designator": "J1",
+        "expected": [
+          1200,
+          1500,
+          0
+        ],
+        "actual": [
+          1200,
+          1500,
+          0
+        ]
+      },
+      {
+        "designator": "R1",
+        "expected": [
+          1750,
+          1600,
+          90
+        ],
+        "actual": [
+          1750,
+          1600,
+          90
+        ]
+      },
+      {
+        "designator": "R2",
+        "expected": [
+          1750,
+          1450,
+          90
+        ],
+        "actual": [
+          1750,
+          1450,
+          90
+        ]
+      },
+      {
+        "designator": "R3",
+        "expected": [
+          1750,
+          1250,
+          0
+        ],
+        "actual": [
+          1750,
+          1250,
+          0
+        ]
+      },
+      {
+        "designator": "TP1",
+        "expected": [
+          1200,
+          1800,
+          0
+        ],
+        "actual": [
+          1200,
+          1800,
+          0
+        ]
+      },
+      {
+        "designator": "TP2",
+        "expected": [
+          1200,
+          1200,
+          0
+        ],
+        "actual": [
+          1200,
+          1200,
+          0
+        ]
+      },
+      {
+        "designator": "TP3",
+        "expected": [
+          1900,
+          1600,
+          0
+        ],
+        "actual": [
+          1900,
+          1600.0000000000002,
+          0
+        ]
+      },
+      {
+        "designator": "TP4",
+        "expected": [
+          1900,
+          1800,
+          0
+        ],
+        "actual": [
+          1900,
+          1800.0000000000002,
+          0
+        ]
+      },
+      {
+        "designator": "U1",
+        "expected": [
+          1500,
+          1500,
+          0
+        ],
+        "actual": [
+          1500,
+          1500,
+          0
+        ]
+      }
+    ],
+    "errors": [],
+    "outlineCreated": true,
+    "mountingHoles": [
+      {
+        "number": "MH1",
+        "id": "16506bcb450ff92a",
+        "x": 1080,
+        "y": 1080,
+        "hole": [
+          "ROUND",
+          98.425197
+        ],
+        "metallization": false
+      },
+      {
+        "number": "MH2",
+        "id": "098125b2abcbabb1",
+        "x": 2100,
+        "y": 1900,
+        "hole": [
+          "ROUND",
+          98.425197
+        ],
+        "metallization": false
+      }
+    ],
+    "outlineId": "5533d88c8ac508d8",
+    "saved": true
+  },
+  "logs": [],
+  "durationMs": 5875
+}

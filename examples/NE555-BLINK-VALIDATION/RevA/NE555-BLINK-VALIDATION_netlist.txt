@@ -1,0 +1,934 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+J1
+FOOTPRINT
+CONN-TH_2P-P5.00_WJ301V-5.00-2P
+PARTTYPE
+WJ301V-5.0-02P-12-00A
+DESCRIPTION
+结构:1x2P;间距:5mm;颜色:蓝色;安装类型:直插;排数:1;每排PIN数:2;额定电流:17.5A;额定电压:250V;线规 - AWG:14~22;线规 - 平方毫米:1.5;工作温度:-30℃~+120℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+WJ301V-5.0-02P-12-00A
+PCB Layer
+Default
+Symbol
+WJ301V-5.0-2P
+Designator
+J1
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+结构:1x2P;间距:5mm;颜色:蓝色;安装类型:直插;排数:1;每排PIN数:2;额定电流:17.5A;额定电压:250V;线规 - AWG:14~22;线规 - 平方毫米:1.5;工作温度:-30℃~+120℃;
+Name
+WJ301V-5.0-02P-12-00A
+Height Above Board
+10.1mm
+Operating Temperature
+-30℃~+120℃
+Wire Gauge - mm2
+1.5
+Wire Gauge - AWG
+14~22
+Voltage Rating (Max)
+250V
+Current Rating
+17.5A
+Screw Specification
+M2.5
+Number of PINs Per Row
+2
+Number of Rows
+1
+Number of Pins
+2P
+Mounting Type
+直插
+Color
+蓝色
+Pitch
+5mm
+Number of Positions or Pins
+1x2P
+3D Model Title
+CONN-TH_2P-P5.00_WJ301V-5.00-2P
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/WJ301V-5.0-02P-12-00A/8969.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+插件,P=5mm
+Manufacturer Part
+WJ301V-5.0-02P-12-00A
+Manufacturer
+KANGNEX(康奈克斯电气)
+Supplier Part
+C8475
+LCSC Part Name
+1x2P 5mm 直插 排数:1 每排P数:2
+Unique ID
+gge1
+
+*
+]
+[
+DESIGNATOR
+U1
+FOOTPRINT
+DIP-8_L9.8-W6.6-P2.54-LS7.6-BL
+PARTTYPE
+NE555P
+DESCRIPTION
+这些器件是精密定时电路，能够产生精确的时间延迟或振荡。在延时或单稳态工作模式下，定时时间间隔由单个外部电阻和电容网络控制。在无稳态工作模式下，频率和占空比可通过两个外部电阻和一个外部电容分别控制
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+NE555P
+PCB Layer
+Default
+Symbol
+NE555P
+Designator
+U1
+Unique ID
+gge2
+LCSC Part Name
+555精密定时器
+Supplier Part
+C46749
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+NE555P
+Supplier Footprint
+DIP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://www.ti.com/cn/lit/ds/symlink/ne555.pdf
+Supplier
+LCSC
+3D Model Title
+DIP-8_L9.8-W6.6-H3.5-LS7.62-P2.54
+Timer Number
+1
+Voltage - Supply
+4.5V~16V
+Output Current
+200mA
+Supply Current
+2mA
+Operating Temperature
+0℃~+70℃
+Features
+占空比可调振荡；复位功能
+Name
+NE555P
+Description
+这些器件是精密定时电路，能够产生精确的时间延迟或振荡。在延时或单稳态工作模式下，定时时间间隔由单个外部电阻和电容网络控制。在无稳态工作模式下，频率和占空比可通过两个外部电阻和一个外部电容分别控制
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0805
+PARTTYPE
+TNPW080510K0BEEN
+DESCRIPTION
+电阻类型:薄膜电阻;阻值:10kΩ;精度:±0.1%;功率:200mW;温度系数:±25ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TNPW080510K0BEEN
+PCB Layer
+Default
+Symbol
+TNPW080510K0BEEN
+Designator
+R1
+Unique ID
+gge3
+LCSC Part Name
+薄膜电阻 10kΩ ±0.1% 200mW
+Supplier Part
+C844462
+Manufacturer
+VISHAY(威世)
+Manufacturer Part
+TNPW080510K0BEEN
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/TNPW080510K0BEEN/904036.html
+Supplier
+LCSC
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+薄膜电阻
+Value
+10kΩ
+Tolerance
+±0.1%
+Power(Watts)
+200mW
+Temperature Coefficient
+±25ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+10kΩ
+Description
+电阻类型:薄膜电阻;阻值:10kΩ;精度:±0.1%;功率:200mW;温度系数:±25ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0805
+PARTTYPE
+AF0805FR-07100KL
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AF0805FR-07100KL
+PCB Layer
+Default
+Symbol
+AF0805FR-07100KL
+Designator
+R2
+Unique ID
+gge4
+LCSC Part Name
+厚膜电阻 100kΩ ±1% 125mW
+Supplier Part
+C192905
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+AF0805FR-07100KL
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/AF0805FR-07100KL/225865.html
+Supplier
+LCSC
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+100kΩ
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+100kΩ
+Description
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0805
+PARTTYPE
+RC0805FR-07560RL
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:560Ω;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RC0805FR-07560RL
+PCB Layer
+Default
+Symbol
+RC0805FR-07560RL
+Designator
+R3
+Unique ID
+gge5
+LCSC Part Name
+厚膜电阻 560Ω ±1% 125mW
+Supplier Part
+C114536
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0805FR-07560RL
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RC0805FR-07560RL/115780.html
+Supplier
+LCSC
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+Type
+厚膜电阻
+Value
+560Ω
+Tolerance
+±1%
+Power(Watts)
+125mW
+Voltage-Supply(Max)
+150V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+560Ω
+Description
+电阻类型:厚膜电阻;阻值:560Ω;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0805
+PARTTYPE
+TCC0805X5R106K160FT
+DESCRIPTION
+容值:10uF;精度:±10%;额定电压:16V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TCC0805X5R106K160FT
+PCB Layer
+Default
+Symbol
+TCC0805X5R106K160FT
+Designator
+C1
+Unique ID
+gge6
+LCSC Part Name
+10uF ±10% 16V
+Supplier Part
+C380332
+Manufacturer
+CCTC(三环)
+Manufacturer Part
+TCC0805X5R106K160FT
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/TCC0805X5R106K160FT/352737.html
+Supplier
+LCSC
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+10uF
+Tolerance
+±10%
+Voltage Rating
+16V
+Temperature Coefficient
+X5R
+Name
+10uF
+Description
+容值:10uF;精度:±10%;额定电压:16V;温度系数:X5R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0805
+PARTTYPE
+C2012X7R2A104M125AE
+DESCRIPTION
+容值:100nF;精度:±20%;额定电压:100V;材质(温度系数):X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C2012X7R2A104M125AE
+PCB Layer
+Default
+Symbol
+C2012X7R2A104M125AE
+Designator
+C2
+Unique ID
+gge7
+LCSC Part Name
+100nF ±20% 100V
+Supplier Part
+C3909697
+Manufacturer
+TDK
+Manufacturer Part
+C2012X7R2A104M125AE
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20230606/B9E1D4FA5049A6C4984F2DC41D008D88.pdf
+Supplier
+LCSC
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Tolerance
+±20%
+Voltage Rated
+100V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±20%;额定电压:100V;材质(温度系数):X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0805
+PARTTYPE
+C2012C0G2A103J125AA
+DESCRIPTION
+容值:10nF;精度:±5%;额定电压:100V;材质(温度系数):C0G;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C2012C0G2A103J125AA
+PCB Layer
+Default
+Symbol
+C2012C0G2A103J125AA
+Designator
+C3
+Unique ID
+gge8
+LCSC Part Name
+10nF ±5% 100V
+Supplier Part
+C2182141
+Manufacturer
+TDK
+Manufacturer Part
+C2012C0G2A103J125AA
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20210429/A277D550B3DDA1CC7810F9A9AD568276.pdf
+Supplier
+LCSC
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+10nF
+Tolerance
+±5%
+Voltage Rated
+100V
+Temperature Coefficient
+C0G
+Name
+10nF
+Description
+容值:10nF;精度:±5%;额定电压:100V;材质(温度系数):C0G;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+LED-TH_BD5.9-P2.54-RD
+PARTTYPE
+333-2SDRD/S530-A3-L
+DESCRIPTION
+灯头类型:5mm圆形灯头;发光颜色:红色;正向压降(Vf):2V~2.4V;功率:60mW;正向电流:20mA;波长:639nm;二极管配置:-;透镜颜色:雾状红色透镜;色温:-;发光强度:100mcd~160mcd;发光角度:30°;载带方式:-;工作温度:-40℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+333-2SDRD/S530-A3-L
+PCB Layer
+Default
+Symbol
+333-2SDRD/S530-A3-L
+Designator
+D1
+Unique ID
+gge9
+LCSC Part Name
+红灯
+Supplier Part
+C409526
+Manufacturer
+EVERLIGHT(亿光)
+Manufacturer Part
+333-2SDRD/S530-A3-L
+Supplier Footprint
+插件,D=5mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+LED-TH_BD5.9-P2.54-RD
+Lamp Holder Type
+5mm圆形灯头
+Illumination Color
+红色
+Voltage - Forward(Vf)
+2V~2.4V
+Power(Watts)
+60mW
+Forward Current
+20mA
+Wavelength - Dominant
+639nm
+Peak Wavelength
+650nm
+Diode Configuration
+-
+Lens Color
+雾状红色透镜
+Color Temperature
+-
+Luminous Intensity
+100mcd~160mcd
+Viewing Angle
+30°
+Mounting Style
+-
+Operating Temperature
+-40℃~+85℃
+Name
+333-2SDRD/S530-A3-L
+Description
+灯头类型:5mm圆形灯头;发光颜色:红色;正向压降(Vf):2V~2.4V;功率:60mW;正向电流:20mA;波长:639nm;二极管配置:-;透镜颜色:雾状红色透镜;色温:-;发光强度:100mcd~160mcd;发光角度:30°;载带方式:-;工作温度:-40℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP1
+FOOTPRINT
+TEST-SMD_L2.7-W1.0
+PARTTYPE
+5017_C238130
+DESCRIPTION
+特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+5017_C238130
+PCB Layer
+Default
+Symbol
+5017
+Designator
+TP1
+Unique ID
+gge10
+LCSC Part Name
+表面贴装测试点
+Supplier Part
+C238130
+Manufacturer
+Keystone
+Manufacturer Part
+5017
+Supplier Footprint
+-
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/5017/237378.html
+Supplier
+LCSC
+3D Model Title
+TEST-SMD_L2.7-W1.0
+Connector Type
+铁环型(贴片)
+Plastic Color
+无塑胶
+Board Space (Diameter φ/ Length x Width)
+3.4mmx1.8mm
+Name
+5017
+Description
+特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP2
+FOOTPRINT
+TEST-SMD_L2.7-W1.0
+PARTTYPE
+5017_C238130
+DESCRIPTION
+特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+5017_C238130
+PCB Layer
+Default
+Symbol
+5017
+Designator
+TP2
+Unique ID
+gge11
+LCSC Part Name
+表面贴装测试点
+Supplier Part
+C238130
+Manufacturer
+Keystone
+Manufacturer Part
+5017
+Supplier Footprint
+-
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/5017/237378.html
+Supplier
+LCSC
+3D Model Title
+TEST-SMD_L2.7-W1.0
+Connector Type
+铁环型(贴片)
+Plastic Color
+无塑胶
+Board Space (Diameter φ/ Length x Width)
+3.4mmx1.8mm
+Name
+5017
+Description
+特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP3
+FOOTPRINT
+TEST-SMD_L2.7-W1.0
+PARTTYPE
+5017_C238130
+DESCRIPTION
+特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+5017_C238130
+PCB Layer
+Default
+Symbol
+5017
+Designator
+TP3
+Unique ID
+gge12
+LCSC Part Name
+表面贴装测试点
+Supplier Part
+C238130
+Manufacturer
+Keystone
+Manufacturer Part
+5017
+Supplier Footprint
+-
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/5017/237378.html
+Supplier
+LCSC
+3D Model Title
+TEST-SMD_L2.7-W1.0
+Connector Type
+铁环型(贴片)
+Plastic Color
+无塑胶
+Board Space (Diameter φ/ Length x Width)
+3.4mmx1.8mm
+Name
+5017
+Description
+特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP4
+FOOTPRINT
+TEST-SMD_L2.7-W1.0
+PARTTYPE
+5017_C238130
+DESCRIPTION
+特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+5017_C238130
+PCB Layer
+Default
+Symbol
+5017
+Designator
+TP4
+Unique ID
+gge13
+LCSC Part Name
+表面贴装测试点
+Supplier Part
+C238130
+Manufacturer
+Keystone
+Manufacturer Part
+5017
+Supplier Footprint
+-
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/5017/237378.html
+Supplier
+LCSC
+3D Model Title
+TEST-SMD_L2.7-W1.0
+Connector Type
+铁环型(贴片)
+Plastic Color
+无塑胶
+Board Space (Diameter φ/ Length x Width)
+3.4mmx1.8mm
+Name
+5017
+Description
+特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+(
++5V 
+J1-1 WJ301V-5.0-02P-12-00A-1 Passive 
+U1-4 NE555P-RESET Passive 
+U1-8 NE555P-VCC Passive 
+R1-1 TNPW080510K0BEEN-1 Passive 
+C2-1 C2012X7R2A104M125AE-1 Passive 
+TP1-1 5017_C238130-1 Passive 
+)
+(
+GND 
+J1-2 WJ301V-5.0-02P-12-00A-2 Passive 
+U1-1 NE555P-GND Passive 
+C1-2 TCC0805X5R106K160FT-2 Passive 
+C2-2 C2012X7R2A104M125AE-2 Passive 
+C3-2 C2012C0G2A103J125AA-2 Passive 
+D1-1 333-2SDRD/S530-A3-L-C Passive 
+TP2-1 5017_C238130-1 Passive 
+)
+(
+TIMING 
+U1-2 NE555P-TRIG Passive 
+U1-6 NE555P-THRES Passive 
+R2-2 AF0805FR-07100KL-2 Passive 
+C1-1 TCC0805X5R106K160FT-1 Passive 
+TP4-1 5017_C238130-1 Passive 
+)
+(
+OUT 
+U1-3 NE555P-OUT Passive 
+R3-1 RC0805FR-07560RL-1 Input   
+TP3-1 5017_C238130-1 Passive 
+)
+(
+CONT 
+U1-5 NE555P-CONT Passive 
+C3-1 C2012C0G2A103J125AA-1 Passive 
+)
+(
+DISCH 
+U1-7 NE555P-DISCH Passive 
+R1-2 TNPW080510K0BEEN-2 Passive 
+R2-1 AF0805FR-07100KL-1 Passive 
+)
+(
+LED_A 
+R3-2 RC0805FR-07560RL-2 Input   
+D1-2 333-2SDRD/S530-A3-L-A Passive 
+)

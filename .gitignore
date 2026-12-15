@@ -1,0 +1,15 @@
+# runtime outputs
+easyeda-agent/projects/*
+!easyeda-agent/projects/.gitkeep
+easyeda-agent/deliveries/*
+!easyeda-agent/deliveries/.gitkeep
+easyeda-agent/.eda_tmp/
+
+# dependencies / build
+node_modules/
+**/node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

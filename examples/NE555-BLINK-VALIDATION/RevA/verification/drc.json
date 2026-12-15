@@ -1,0 +1,10 @@
+{
+  "version": "RevA",
+  "state": "passed",
+  "totalCount": 0,
+  "failedItems": 0,
+  "violations": [],
+  "checkedAt": 1797223790451,
+  "strict": true,
+  "booleanPassed": true
+}

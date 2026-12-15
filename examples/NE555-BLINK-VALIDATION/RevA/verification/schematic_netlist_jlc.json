@@ -1,0 +1,908 @@
+{
+    "version": "2.0.0",
+    "projectId": "60b2adb8e3ddc0a9c185985630952d83d71c2e4356f9f3b9f70db61dba622efb",
+    "components": {
+        "gge1": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "e79ab6efa2d1df60",
+                "Footprint": "457e2b9ae76324ce",
+                "PCB Layer": "Default",
+                "Symbol": "7016908c10887880",
+                "Designator": "J1",
+                "Channel ID": "$1aac1",
+                "Group ID": "",
+                "Reuse Block": "",
+                "Description": "结构:1x2P;间距:5mm;颜色:蓝色;安装类型:直插;排数:1;每排PIN数:2;额定电流:17.5A;额定电压:250V;线规 - AWG:14~22;线规 - 平方毫米:1.5;工作温度:-30℃~+120℃;",
+                "Name": "={Manufacturer Part}",
+                "Height Above Board": "10.1mm",
+                "Operating Temperature": "-30℃~+120℃",
+                "Wire Gauge - mm2": "1.5",
+                "Wire Gauge - AWG": "14~22",
+                "Voltage Rating (Max)": "250V",
+                "Current Rating": "17.5A",
+                "Screw Specification": "M2.5",
+                "Number of PINs Per Row": "2",
+                "Number of Rows": "1",
+                "Number of Pins": "2P",
+                "Mounting Type": "直插",
+                "Color": "蓝色",
+                "Pitch": "5mm",
+                "Number of Positions or Pins": "1x2P",
+                "3D Model Transform": "417.322,295.275,0,0,0,0,-11.811,9.843,-165.354",
+                "3D Model Title": "CONN-TH_2P-P5.00_WJ301V-5.00-2P",
+                "3D Model": "404433c5b4134035b9abeef2fd5cbe10",
+                "Supplier": "LCSC",
+                "Datasheet": "https://item.szlcsc.com/datasheet/WJ301V-5.0-02P-12-00A/8969.html",
+                "JLCPCB Part Class": "Extended Part",
+                "Supplier Footprint": "插件,P=5mm",
+                "Manufacturer Part": "WJ301V-5.0-02P-12-00A",
+                "Manufacturer": "KANGNEX(康奈克斯电气)",
+                "Supplier Part": "C8475",
+                "LCSC Part Name": "1x2P 5mm 直插 排数:1 每排P数:2",
+                "Unique ID": "gge1",
+                "DeviceName": "WJ301V-5.0-02P-12-00A",
+                "FootprintName": "CONN-TH_2P-P5.00_WJ301V-5.00-2P"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "+5V",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "30dbd8f967d00172",
+                "Footprint": "794d7d2d78ed8a67",
+                "PCB Layer": "Default",
+                "Symbol": "d0d031ef856beefc",
+                "Designator": "U1",
+                "Unique ID": "gge2",
+                "LCSC Part Name": "555精密定时器",
+                "Supplier Part": "C46749",
+                "Manufacturer": "TI(德州仪器)",
+                "Manufacturer Part": "NE555P",
+                "Supplier Footprint": "DIP-8",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://www.ti.com/cn/lit/ds/symlink/ne555.pdf",
+                "Supplier": "LCSC",
+                "3D Model": "db2af726fcec488f8bf8e467aca974b3",
+                "3D Model Title": "DIP-8_L9.8-W6.6-H3.5-LS7.62-P2.54",
+                "3D Model Transform": "385.826,311.8104,0,0,0,0,-1.693,0,-137.795",
+                "Timer Number": "1",
+                "Voltage - Supply": "4.5V~16V",
+                "Output Current": "200mA",
+                "Supply Current": "2mA",
+                "Operating Temperature": "0℃~+70℃",
+                "Features": "占空比可调振荡；复位功能",
+                "Name": "={Manufacturer Part}",
+                "Description": "这些器件是精密定时电路，能够产生精确的时间延迟或振荡。在延时或单稳态工作模式下，定时时间间隔由单个外部电阻和电容网络控制。在无稳态工作模式下，频率和占空比可通过两个外部电阻和一个外部电容分别控制",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "NE555P",
+                "FootprintName": "DIP-8_L9.8-W6.6-P2.54-LS7.6-BL"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "GND",
+                    "number": "1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "TRIG",
+                    "number": "2",
+                    "net": "TIMING",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "OUT",
+                    "number": "3",
+                    "net": "OUT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "RESET",
+                    "number": "4",
+                    "net": "+5V",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "CONT",
+                    "number": "5",
+                    "net": "CONT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "THRES",
+                    "number": "6",
+                    "net": "TIMING",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "DISCH",
+                    "number": "7",
+                    "net": "DISCH",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "VCC",
+                    "number": "8",
+                    "net": "+5V",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                }
+            }
+        },
+        "gge3": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "ea1489865ed1e719",
+                "Footprint": "25df8a320907d6e6",
+                "PCB Layer": "Default",
+                "Symbol": "56c432a384aa0d4c",
+                "Designator": "R1",
+                "Unique ID": "gge3",
+                "LCSC Part Name": "薄膜电阻 10kΩ ±0.1% 200mW",
+                "Supplier Part": "C844462",
+                "Manufacturer": "VISHAY(威世)",
+                "Manufacturer Part": "TNPW080510K0BEEN",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/TNPW080510K0BEEN/904036.html",
+                "Supplier": "LCSC",
+                "3D Model": "37a81e68749a4138bd2dfa6897b24b85",
+                "3D Model Title": "R0805_L2.0-W1.3-H0.6",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+                "Type": "薄膜电阻",
+                "Value": "10kΩ",
+                "Tolerance": "±0.1%",
+                "Power(Watts)": "200mW",
+                "Temperature Coefficient": "±25ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "电阻类型:薄膜电阻;阻值:10kΩ;精度:±0.1%;功率:200mW;温度系数:±25ppm/℃;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "DeviceName": "TNPW080510K0BEEN",
+                "FootprintName": "R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "+5V",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "DISCH",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge4": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "feec54703629d826",
+                "Footprint": "25df8a320907d6e6",
+                "PCB Layer": "Default",
+                "Symbol": "4badef5bf55b47d2",
+                "Designator": "R2",
+                "Unique ID": "gge4",
+                "LCSC Part Name": "厚膜电阻 100kΩ ±1% 125mW",
+                "Supplier Part": "C192905",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "AF0805FR-07100KL",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/AF0805FR-07100KL/225865.html",
+                "Supplier": "LCSC",
+                "3D Model": "37a81e68749a4138bd2dfa6897b24b85",
+                "3D Model Title": "R0805_L2.0-W1.3-H0.6",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+                "Type": "厚膜电阻",
+                "Value": "100kΩ",
+                "Tolerance": "±1%",
+                "Power(Watts)": "125mW",
+                "Voltage-Supply(Max)": "150V",
+                "Temperature Coefficient": "±100ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "DeviceName": "AF0805FR-07100KL",
+                "FootprintName": "R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "DISCH",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "TIMING",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge5": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "c5147e12e0b095f0",
+                "Footprint": "25df8a320907d6e6",
+                "PCB Layer": "Default",
+                "Symbol": "1537890006f5caae",
+                "Designator": "R3",
+                "Unique ID": "gge5",
+                "LCSC Part Name": "厚膜电阻 560Ω ±1% 125mW",
+                "Supplier Part": "C114536",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "RC0805FR-07560RL",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/RC0805FR-07560RL/115780.html",
+                "Supplier": "LCSC",
+                "3D Model": "37a81e68749a4138bd2dfa6897b24b85",
+                "3D Model Title": "R0805_L2.0-W1.3-H0.6",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+                "Type": "厚膜电阻",
+                "Value": "560Ω",
+                "Tolerance": "±1%",
+                "Power(Watts)": "125mW",
+                "Voltage-Supply(Max)": "150V",
+                "Temperature Coefficient": "±100ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "电阻类型:厚膜电阻;阻值:560Ω;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I5",
+                "DeviceName": "RC0805FR-07560RL",
+                "FootprintName": "R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "OUT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "LED_A",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge6": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "7206753462d0ff16",
+                "Footprint": "74190a9bbba458dc",
+                "PCB Layer": "Default",
+                "Symbol": "dbbcdac6483a64ab",
+                "Designator": "C1",
+                "Unique ID": "gge6",
+                "LCSC Part Name": "10uF ±10% 16V",
+                "Supplier Part": "C380332",
+                "Manufacturer": "CCTC(三环)",
+                "Manufacturer Part": "TCC0805X5R106K160FT",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/TCC0805X5R106K160FT/352737.html",
+                "Supplier": "LCSC",
+                "3D Model": "1ba041120af144c991958decab20d241",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Value": "10uF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "16V",
+                "Temperature Coefficient": "X5R",
+                "Name": "={Value}",
+                "Description": "容值:10uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I6",
+                "DeviceName": "TCC0805X5R106K160FT",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "TIMING",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge7": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "a27ca4ce6dce519d",
+                "Footprint": "74190a9bbba458dc",
+                "PCB Layer": "Default",
+                "Symbol": "1049a73fc1fa7728",
+                "Designator": "C2",
+                "Unique ID": "gge7",
+                "LCSC Part Name": "100nF ±20% 100V",
+                "Supplier Part": "C3909697",
+                "Manufacturer": "TDK",
+                "Manufacturer Part": "C2012X7R2A104M125AE",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230606/B9E1D4FA5049A6C4984F2DC41D008D88.pdf",
+                "Supplier": "LCSC",
+                "3D Model": "1ba041120af144c991958decab20d241",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Value": "100nF",
+                "Tolerance": "±20%",
+                "Voltage Rated": "100V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "容值:100nF;精度:±20%;额定电压:100V;材质(温度系数):X7R;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I7",
+                "DeviceName": "C2012X7R2A104M125AE",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "+5V",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge8": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "aa150b2434c3dd80",
+                "Footprint": "74190a9bbba458dc",
+                "PCB Layer": "Default",
+                "Symbol": "db487a2ff18de3c1",
+                "Designator": "C3",
+                "Unique ID": "gge8",
+                "LCSC Part Name": "10nF ±5% 100V",
+                "Supplier Part": "C2182141",
+                "Manufacturer": "TDK",
+                "Manufacturer Part": "C2012C0G2A103J125AA",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210429/A277D550B3DDA1CC7810F9A9AD568276.pdf",
+                "Supplier": "LCSC",
+                "3D Model": "1ba041120af144c991958decab20d241",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Value": "10nF",
+                "Tolerance": "±5%",
+                "Voltage Rated": "100V",
+                "Temperature Coefficient": "C0G",
+                "Name": "={Value}",
+                "Description": "容值:10nF;精度:±5%;额定电压:100V;材质(温度系数):C0G;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I8",
+                "DeviceName": "C2012C0G2A103J125AA",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "CONT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge9": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "048ecca9a25f48c0",
+                "Footprint": "88f8895b5f05a58a",
+                "PCB Layer": "Default",
+                "Symbol": "bd3e3879374b2308",
+                "Designator": "D1",
+                "Unique ID": "gge9",
+                "LCSC Part Name": "红灯",
+                "Supplier Part": "C409526",
+                "Manufacturer": "EVERLIGHT(亿光)",
+                "Manufacturer Part": "333-2SDRD/S530-A3-L",
+                "Supplier Footprint": "插件,D=5mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "3D Model": "0ecbca0d139a466b8fc3aef618bbaa4e",
+                "3D Model Title": "LED-TH_BD5.9-P2.54-RD",
+                "3D Model Transform": "211.96686,228.01584,0,0,0,0,7.874,0,-137.795",
+                "Lamp Holder Type": "5mm圆形灯头",
+                "Illumination Color": "红色",
+                "Voltage - Forward(Vf)": "2V~2.4V",
+                "Power(Watts)": "60mW",
+                "Forward Current": "20mA",
+                "Wavelength - Dominant": "639nm",
+                "Peak Wavelength": "650nm",
+                "Diode Configuration": "-",
+                "Lens Color": "雾状红色透镜",
+                "Color Temperature": "-",
+                "Luminous Intensity": "100mcd~160mcd",
+                "Viewing Angle": "30°",
+                "Mounting Style": "-",
+                "Operating Temperature": "-40℃~+85℃",
+                "Name": "={Manufacturer Part}",
+                "Description": "灯头类型:5mm圆形灯头;发光颜色:红色;正向压降(Vf):2V~2.4V;功率:60mW;正向电流:20mA;波长:639nm;二极管配置:-;透镜颜色:雾状红色透镜;色温:-;发光强度:100mcd~160mcd;发光角度:30°;载带方式:-;工作温度:-40℃~+85℃;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I9",
+                "DeviceName": "333-2SDRD/S530-A3-L",
+                "FootprintName": "LED-TH_BD5.9-P2.54-RD"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "C",
+                    "number": "1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "A",
+                    "number": "2",
+                    "net": "LED_A",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge10": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "40c8ace0eb887894",
+                "Footprint": "cbb626c7925c7be5",
+                "PCB Layer": "Default",
+                "Symbol": "2b58eeff34ddb123",
+                "Designator": "TP1",
+                "Unique ID": "gge10",
+                "LCSC Part Name": "表面贴装测试点",
+                "Supplier Part": "C238130",
+                "Manufacturer": "Keystone",
+                "Manufacturer Part": "5017",
+                "Supplier Footprint": "-",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/5017/237378.html",
+                "Supplier": "LCSC",
+                "3D Model": "81281eb29232457a940d4ddaa05136d7",
+                "3D Model Title": "TEST-SMD_L2.7-W1.0",
+                "3D Model Transform": "104.94,40,0,0,0,0,0,0,0",
+                "Connector Type": "铁环型(贴片)",
+                "Plastic Color": "无塑胶",
+                "Board Space (Diameter φ/ Length x Width)": "3.4mmx1.8mm",
+                "Name": "={Manufacturer Part}",
+                "Description": "特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I10",
+                "DeviceName": "5017_C238130",
+                "FootprintName": "TEST-SMD_L2.7-W1.0"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "+5V",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "gge11": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "40c8ace0eb887894",
+                "Footprint": "cbb626c7925c7be5",
+                "PCB Layer": "Default",
+                "Symbol": "2b58eeff34ddb123",
+                "Designator": "TP2",
+                "Unique ID": "gge11",
+                "LCSC Part Name": "表面贴装测试点",
+                "Supplier Part": "C238130",
+                "Manufacturer": "Keystone",
+                "Manufacturer Part": "5017",
+                "Supplier Footprint": "-",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/5017/237378.html",
+                "Supplier": "LCSC",
+                "3D Model": "81281eb29232457a940d4ddaa05136d7",
+                "3D Model Title": "TEST-SMD_L2.7-W1.0",
+                "3D Model Transform": "104.94,40,0,0,0,0,0,0,0",
+                "Connector Type": "铁环型(贴片)",
+                "Plastic Color": "无塑胶",
+                "Board Space (Diameter φ/ Length x Width)": "3.4mmx1.8mm",
+                "Name": "={Manufacturer Part}",
+                "Description": "特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I11",
+                "DeviceName": "5017_C238130",
+                "FootprintName": "TEST-SMD_L2.7-W1.0"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "gge12": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "40c8ace0eb887894",
+                "Footprint": "cbb626c7925c7be5",
+                "PCB Layer": "Default",
+                "Symbol": "2b58eeff34ddb123",
+                "Designator": "TP3",
+                "Unique ID": "gge12",
+                "LCSC Part Name": "表面贴装测试点",
+                "Supplier Part": "C238130",
+                "Manufacturer": "Keystone",
+                "Manufacturer Part": "5017",
+                "Supplier Footprint": "-",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/5017/237378.html",
+                "Supplier": "LCSC",
+                "3D Model": "81281eb29232457a940d4ddaa05136d7",
+                "3D Model Title": "TEST-SMD_L2.7-W1.0",
+                "3D Model Transform": "104.94,40,0,0,0,0,0,0,0",
+                "Connector Type": "铁环型(贴片)",
+                "Plastic Color": "无塑胶",
+                "Board Space (Diameter φ/ Length x Width)": "3.4mmx1.8mm",
+                "Name": "={Manufacturer Part}",
+                "Description": "特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I12",
+                "DeviceName": "5017_C238130",
+                "FootprintName": "TEST-SMD_L2.7-W1.0"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "OUT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "gge13": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "40c8ace0eb887894",
+                "Footprint": "cbb626c7925c7be5",
+                "PCB Layer": "Default",
+                "Symbol": "2b58eeff34ddb123",
+                "Designator": "TP4",
+                "Unique ID": "gge13",
+                "LCSC Part Name": "表面贴装测试点",
+                "Supplier Part": "C238130",
+                "Manufacturer": "Keystone",
+                "Manufacturer Part": "5017",
+                "Supplier Footprint": "-",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/5017/237378.html",
+                "Supplier": "LCSC",
+                "3D Model": "81281eb29232457a940d4ddaa05136d7",
+                "3D Model Title": "TEST-SMD_L2.7-W1.0",
+                "3D Model Transform": "104.94,40,0,0,0,0,0,0,0",
+                "Connector Type": "铁环型(贴片)",
+                "Plastic Color": "无塑胶",
+                "Board Space (Diameter φ/ Length x Width)": "3.4mmx1.8mm",
+                "Name": "={Manufacturer Part}",
+                "Description": "特性：采用扁平线制造,提供大安装表面积。高效、安全的板级测试。简化密集电路板上的测试。与真空和机械拾放组装系统兼容。所有导电聚苯乙烯载带符合ANSA/EIA 481标准。超低外形,适用于先进的表面贴装PCB应用。独特设计提供卓越的强度和耐用性。定位销在组装过程中提供精确位置。增加焊接强度。可用作SMT测试点,或与0.032 [0.80]板配合使用时,用作THM测试点",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I13",
+                "DeviceName": "5017_C238130",
+                "FootprintName": "TEST-SMD_L2.7-W1.0"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "TIMING",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "+5V": {
+                "net": "+5V",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "GND": {
+                "net": "GND",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "TIMING": {
+                "net": "TIMING",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "OUT": {
+                "net": "OUT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CONT": {
+                "net": "CONT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "DISCH": {
+                "net": "DISCH",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LED_A": {
+                "net": "LED_A",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

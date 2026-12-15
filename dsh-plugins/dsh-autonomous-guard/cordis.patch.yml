@@ -1,0 +1,4 @@
+# Host plugin: hard no-question enforcement for /pcb autonomous runs.
+- insert:
+    - id: autonomous-guard
+      name: '@local/dsh-autonomous-guard'

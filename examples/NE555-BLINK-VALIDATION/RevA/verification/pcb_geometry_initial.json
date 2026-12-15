@@ -1,0 +1,1189 @@
+{
+  "ok": true,
+  "value": {
+    "components": [
+      {
+        "designator": "C1",
+        "name": "={Value}",
+        "x": 1141.4990000049484,
+        "y": -475.32640000000134,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "2",
+            "net": "GND",
+            "x": 1180.9,
+            "y": -475.3,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              55.5,
+              53.1,
+              0
+            ],
+            "metallization": true,
+            "id": "12699a205a541beae15"
+          },
+          {
+            "number": "1",
+            "net": "TIMING",
+            "x": 1102.1,
+            "y": -475.3,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              55.5,
+              53.1,
+              0
+            ],
+            "metallization": true,
+            "id": "12699a205a541beae16"
+          }
+        ]
+      },
+      {
+        "designator": "C2",
+        "name": "={Value}",
+        "x": 1141.4990000049477,
+        "y": -832.7233895281197,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "2",
+            "net": "GND",
+            "x": 1180.9,
+            "y": -832.7,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              55.5,
+              53.1,
+              0
+            ],
+            "metallization": true,
+            "id": "422784b7c88112efe15"
+          },
+          {
+            "number": "1",
+            "net": "+5V",
+            "x": 1102.1,
+            "y": -832.7,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              55.5,
+              53.1,
+              0
+            ],
+            "metallization": true,
+            "id": "422784b7c88112efe16"
+          }
+        ]
+      },
+      {
+        "designator": "C3",
+        "name": "={Value}",
+        "x": 1141.4990000049477,
+        "y": -1391.9118895281185,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "2",
+            "net": "GND",
+            "x": 1180.9,
+            "y": -1391.9,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              55.5,
+              53.1,
+              0
+            ],
+            "metallization": true,
+            "id": "93f00e7bf8122e94e15"
+          },
+          {
+            "number": "1",
+            "net": "CONT",
+            "x": 1102.1,
+            "y": -1391.9,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              55.5,
+              53.1,
+              0
+            ],
+            "metallization": true,
+            "id": "93f00e7bf8122e94e16"
+          }
+        ]
+      },
+      {
+        "designator": "D1",
+        "name": "={Manufacturer Part}",
+        "x": 1361.714000013485,
+        "y": -653.7593895281202,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x": 1311.7,
+            "y": -653.8,
+            "rotation": 0,
+            "hole": [
+              "ROUND",
+              39.37
+            ],
+            "shape": [
+              "ELLIPSE",
+              70.9,
+              70.9
+            ],
+            "metallization": true,
+            "id": "a93b01d55b8a93c9e12"
+          },
+          {
+            "number": "2",
+            "net": "LED_A",
+            "x": 1411.7,
+            "y": -653.8,
+            "rotation": 0,
+            "hole": [
+              "ROUND",
+              39.37
+            ],
+            "shape": [
+              "ELLIPSE",
+              70.9,
+              70.9
+            ],
+            "metallization": true,
+            "id": "a93b01d55b8a93c9e13"
+          }
+        ]
+      },
+      {
+        "designator": "J1",
+        "name": "={Manufacturer Part}",
+        "x": 225.57000000494924,
+        "y": -1070.5108895281198,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x": 127,
+            "y": -1070.5,
+            "rotation": 0,
+            "hole": [
+              "ROUND",
+              51.182
+            ],
+            "shape": [
+              "ELLIPSE",
+              78.7,
+              78.7
+            ],
+            "metallization": true,
+            "id": "39e1cfa0a5850c29e29"
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "x": 324.2,
+            "y": -1070.5,
+            "rotation": 0,
+            "hole": [
+              "ROUND",
+              51.182
+            ],
+            "shape": [
+              "ELLIPSE",
+              78.7,
+              78.7
+            ],
+            "metallization": true,
+            "id": "39e1cfa0a5850c29e30"
+          }
+        ]
+      },
+      {
+        "designator": "R1",
+        "name": "={Value}",
+        "x": 969.1710000049486,
+        "y": -475.3263999999988,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "2",
+            "net": "DISCH",
+            "x": 1008.5,
+            "y": -475.3,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              44.6,
+              54.2,
+              0
+            ],
+            "metallization": true,
+            "id": "c8a99ab595f7f737e10"
+          },
+          {
+            "number": "1",
+            "net": "+5V",
+            "x": 929.8,
+            "y": -475.3,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              44.6,
+              54.2,
+              0
+            ],
+            "metallization": true,
+            "id": "c8a99ab595f7f737e11"
+          }
+        ]
+      },
+      {
+        "designator": "R2",
+        "name": "={Value}",
+        "x": 969.1710000049479,
+        "y": -832.7233895281177,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "2",
+            "net": "TIMING",
+            "x": 1008.5,
+            "y": -832.7,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              44.6,
+              54.2,
+              0
+            ],
+            "metallization": true,
+            "id": "722193d27edd57b8e10"
+          },
+          {
+            "number": "1",
+            "net": "DISCH",
+            "x": 929.8,
+            "y": -832.7,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              44.6,
+              54.2,
+              0
+            ],
+            "metallization": true,
+            "id": "722193d27edd57b8e11"
+          }
+        ]
+      },
+      {
+        "designator": "R3",
+        "name": "={Value}",
+        "x": 969.1710000049479,
+        "y": -1391.9118895281192,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "2",
+            "net": "LED_A",
+            "x": 1008.5,
+            "y": -1391.9,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              44.6,
+              54.2,
+              0
+            ],
+            "metallization": true,
+            "id": "219c06f7940b6c78e10"
+          },
+          {
+            "number": "1",
+            "net": "OUT",
+            "x": 929.8,
+            "y": -1391.9,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              44.6,
+              54.2,
+              0
+            ],
+            "metallization": true,
+            "id": "219c06f7940b6c78e11"
+          }
+        ]
+      },
+      {
+        "designator": "TP1",
+        "name": "={Manufacturer Part}",
+        "x": 1361.714000013484,
+        "y": -246.85040000000072,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "x": 1361.7,
+            "y": -246.9,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              135,
+              70.1,
+              0
+            ],
+            "metallization": true,
+            "id": "26e97ad0873a98dee4"
+          }
+        ]
+      },
+      {
+        "designator": "TP2",
+        "name": "={Manufacturer Part}",
+        "x": 1361.714000013484,
+        "y": -366.5354000000002,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x": 1361.7,
+            "y": -366.5,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              135,
+              70.1,
+              0
+            ],
+            "metallization": true,
+            "id": "8fad9b69d1caa10fe4"
+          }
+        ]
+      },
+      {
+        "designator": "TP3",
+        "name": "={Manufacturer Part}",
+        "x": 1361.714000013484,
+        "y": -1283.1208895281202,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "1",
+            "net": "OUT",
+            "x": 1361.7,
+            "y": -1283.1,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              135,
+              70.1,
+              0
+            ],
+            "metallization": true,
+            "id": "e8a4ff3a00838fd7e4"
+          }
+        ]
+      },
+      {
+        "designator": "TP4",
+        "name": "={Manufacturer Part}",
+        "x": 1361.714000013484,
+        "y": -1500.171889528117,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "1",
+            "net": "TIMING",
+            "x": 1361.7,
+            "y": -1500.2,
+            "rotation": 0,
+            "hole": null,
+            "shape": [
+              "RECT",
+              135,
+              70.1,
+              0
+            ],
+            "metallization": true,
+            "id": "633eecd9914ae7e8e4"
+          }
+        ]
+      },
+      {
+        "designator": "U1",
+        "name": "={Manufacturer Part}",
+        "x": 677.9130000049477,
+        "y": -1070.5108895281205,
+        "rotation": 0,
+        "layer": 1,
+        "pins": [
+          {
+            "number": "1",
+            "net": "GND",
+            "x": 527.9,
+            "y": -1220.5,
+            "rotation": 0,
+            "hole": [
+              "ROUND",
+              35.434
+            ],
+            "shape": [
+              "RECT",
+              59.1,
+              59.1,
+              0
+            ],
+            "metallization": true,
+            "id": "f7ce765dba05fc50e8"
+          },
+          {
+            "number": "2",
+            "net": "TIMING",
+            "x": 627.9,
+            "y": -1220.5,
+            "rotation": 90,
+            "hole": [
+              "ROUND",
+              35.434
+            ],
+            "shape": [
+              "ELLIPSE",
+              59.1,
+              59.1
+            ],
+            "metallization": true,
+            "id": "f7ce765dba05fc50e9"
+          },
+          {
+            "number": "3",
+            "net": "OUT",
+            "x": 727.9,
+            "y": -1220.5,
+            "rotation": 90,
+            "hole": [
+              "ROUND",
+              35.434
+            ],
+            "shape": [
+              "ELLIPSE",
+              59.1,
+              59.1
+            ],
+            "metallization": true,
+            "id": "f7ce765dba05fc50e10"
+          },
+          {
+            "number": "4",
+            "net": "+5V",
+            "x": 827.9,
+            "y": -1220.5,
+            "rotation": 90,
+            "hole": [
+              "ROUND",
+              35.434
+            ],
+            "shape": [
+              "ELLIPSE",
+              59.1,
+              59.1
+            ],
+            "metallization": true,
+            "id": "f7ce765dba05fc50e11"
+          },
+          {
+            "number": "8",
+            "net": "+5V",
+            "x": 527.9,
+            "y": -920.5,
+            "rotation": 90,
+            "hole": [
+              "ROUND",
+              35.434
+            ],
+            "shape": [
+              "ELLIPSE",
+              59.1,
+              59.1
+            ],
+            "metallization": true,
+            "id": "f7ce765dba05fc50e12"
+          },
+          {
+            "number": "7",
+            "net": "DISCH",
+            "x": 627.9,
+            "y": -920.5,
+            "rotation": 90,
+            "hole": [
+              "ROUND",
+              35.434
+            ],
+            "shape": [
+              "ELLIPSE",
+              59.1,
+              59.1
+            ],
+            "metallization": true,
+            "id": "f7ce765dba05fc50e13"
+          },
+          {
+            "number": "6",
+            "net": "TIMING",
+            "x": 727.9,
+            "y": -920.5,
+            "rotation": 90,
+            "hole": [
+              "ROUND",
+              35.434
+            ],
+            "shape": [
+              "ELLIPSE",
+              59.1,
+              59.1
+            ],
+            "metallization": true,
+            "id": "f7ce765dba05fc50e14"
+          },
+          {
+            "number": "5",
+            "net": "CONT",
+            "x": 827.9,
+            "y": -920.5,
+            "rotation": 90,
+            "hole": [
+              "ROUND",
+              35.434
+            ],
+            "shape": [
+              "ELLIPSE",
+              59.1,
+              59.1
+            ],
+            "metallization": true,
+            "id": "f7ce765dba05fc50e15"
+          }
+        ]
+      }
+    ],
+    "rules": {
+      "config": {
+        "Spacing": {
+          "Safe Spacing": {
+            "copperThickness1oz": {
+              "editName": "copperThickness1oz",
+              "unit": "mm",
+              "isSetDefault": true,
+              "column": [
+                "Track",
+                "SMD Pad",
+                "TH Pad",
+                "SMD Test Point",
+                "TH Test Point",
+                "Via",
+                "Fill Region/Teardrop",
+                "Copper/Plane Zone",
+                "Slot Region",
+                "Line",
+                "Text/Image",
+                "Board Outline"
+              ],
+              "row": [
+                "Track",
+                "SMD Pad",
+                "TH Pad",
+                "SMD Test Point",
+                "TH Test Point",
+                "Via",
+                "Fill Region/Teardrop",
+                "Copper/Plane Zone",
+                "Slot Region",
+                "Line",
+                "Text/Image",
+                "Board Outline",
+                "Hole"
+              ],
+              "status": 0,
+              "tables": {
+                "1": {
+                  "status": 1,
+                  "content": [
+                    [
+                      0.10199878
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254
+                    ],
+                    [
+                      0.29999939999999997,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.254,
+                      0.15239999999999998
+                    ],
+                    [
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.254,
+                      0.29999939999999997,
+                      0.15239999999999998
+                    ],
+                    [
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.254,
+                      0.15239999999999998,
+                      0.15239999999999998,
+                      0.15239999999999998
+                    ],
+                    [
+                      0.29972,
+                      0.29972,
+                      0.29972,
+                      0.29972,
+                      0.29972,
+                      0.29972,
+                      0.29972,
+                      0.254,
+                      0.29972,
+                      0.29972,
+                      0.29972
+                    ],
+                    [
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.254,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998
+                    ]
+                  ]
+                }
+              }
+            },
+            "copperThickness2oz": {
+              "editName": "copperThickness2oz",
+              "unit": "mm",
+              "isSetDefault": false,
+              "column": [
+                "Track",
+                "SMD Pad",
+                "TH Pad",
+                "SMD Test Point",
+                "TH Test Point",
+                "Via",
+                "Fill Region/Teardrop",
+                "Copper/Plane Zone",
+                "Slot Region",
+                "Line",
+                "Text/Image",
+                "Board Outline"
+              ],
+              "row": [
+                "Track",
+                "SMD Pad",
+                "TH Pad",
+                "SMD Test Point",
+                "TH Test Point",
+                "Via",
+                "Fill Region/Teardrop",
+                "Copper/Plane Zone",
+                "Slot Region",
+                "Line",
+                "Text/Image",
+                "Board Outline",
+                "Hole"
+              ],
+              "status": 0,
+              "tables": {
+                "1": {
+                  "status": 1,
+                  "content": [
+                    [
+                      0.20299933999999997
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254,
+                      0.254
+                    ],
+                    [
+                      0.29999939999999997,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.254,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.254,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122,
+                      0.254,
+                      0.15200122,
+                      0.15200122,
+                      0.15200122
+                    ],
+                    [
+                      0.29999939999999997,
+                      0.29999939999999997,
+                      0.29999939999999997,
+                      0.29999939999999997,
+                      0.29999939999999997,
+                      0.29999939999999997,
+                      0.29999939999999997,
+                      0.254,
+                      0.29999939999999997,
+                      0.29999939999999997,
+                      0.29999939999999997
+                    ],
+                    [
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.254,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998,
+                      0.17599659999999998
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          "Other Spacing": {
+            "otherClearance": {
+              "editName": "otherClearance",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "device2device": 0,
+                "thru2Smd": 0,
+                "hole2Hole": 0.3
+              }
+            }
+          },
+          "Creepage Distance": {
+            "creepage": {
+              "editName": "creepage",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "creepageDistance": 0,
+                "ignoreLayer": true
+              }
+            }
+          }
+        },
+        "Physics": {
+          "Track": {
+            "copperThickness1oz": {
+              "editName": "copperThickness1oz",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "status": 1,
+                "data": {
+                  "1": {
+                    "minValue": 0.127,
+                    "defaultValue": 0.254,
+                    "maxValue": 2.54
+                  }
+                }
+              }
+            },
+            "copperThickness2oz": {
+              "editName": "copperThickness2oz",
+              "unit": "mm",
+              "isSetDefault": false,
+              "form": {
+                "status": 1,
+                "data": {
+                  "1": {
+                    "minValue": 0.20299933999999997,
+                    "defaultValue": 0.254,
+                    "maxValue": 2.54
+                  }
+                }
+              }
+            }
+          },
+          "Net Length Range": {
+            "netLength": {
+              "editName": "netLength",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "netLengthMin": 0,
+                "netLengthMax": 0
+              }
+            }
+          },
+          "Net Length Tolerance": {
+            "netLengthTolerance": {
+              "editName": "netLengthTolerance",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "netLengthTolerance": 25.4
+              }
+            }
+          },
+          "Differential Pair": {
+            "differentialPair": {
+              "editName": "differentialPair",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "strokeWidthTables": {
+                  "status": 1,
+                  "data": {
+                    "1": {
+                      "minValue": 0.127,
+                      "defaultValue": 0.254,
+                      "maxValue": 2.54
+                    }
+                  }
+                },
+                "diffPairSpacingTables": {
+                  "status": 1,
+                  "data": {
+                    "1": {
+                      "minValue": 0.15239999999999998,
+                      "defaultValue": 0.15239999999999998,
+                      "maxValue": 0
+                    }
+                  }
+                },
+                "toleranceUnit": "mm",
+                "differentailPairLenTolerMax": 0.254
+              }
+            }
+          },
+          "Blind/Buried Via": {
+            "blindVia": {
+              "editName": "blindVia",
+              "isSetDefault": true,
+              "table": []
+            }
+          },
+          "Via Size": {
+            "viaSize": {
+              "editName": "viaSize",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "viaOuterdiameterMin": 0.49999899999999997,
+                "viaOuterdiameterMax": 10.00000032,
+                "viaOuterdiameterDefault": 0.61000132,
+                "viaInnerdiameterMin": 0.29999939999999997,
+                "viaInnerdiameterMax": 6.2999975599999996,
+                "viaInnerdiameterDefault": 0.30499812
+              }
+            }
+          },
+          "Height": {
+            "height": {
+              "editName": "height",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "maxHeight": 0
+              }
+            }
+          }
+        },
+        "Plane": {
+          "Plane Zone": {
+            "innerPlane": {
+              "editName": "innerPlane",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "status": 1,
+                "data": {
+                  "1": {
+                    "connectMode": 0,
+                    "lineClearance": 0.254,
+                    "lineWidth": 0.254,
+                    "lineAngle": 90
+                  }
+                }
+              }
+            }
+          },
+          "Copper Zone": {
+            "copperRegion": {
+              "editName": "copperRegion",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "singleLayerPadModel": {
+                  "status": 1,
+                  "data": {
+                    "1": {
+                      "connectMode": 0,
+                      "lineClearance": 0.254,
+                      "lineWidth": 0.254,
+                      "lineAngle": 90
+                    }
+                  }
+                },
+                "multiLayerPadModel": {
+                  "status": 1,
+                  "data": {
+                    "1": {
+                      "connectMode": 0,
+                      "lineClearance": 0.254,
+                      "lineWidth": 0.254,
+                      "lineAngle": 90
+                    }
+                  }
+                },
+                "trackConnectModel": {
+                  "status": 1,
+                  "data": {
+                    "1": {
+                      "trackConnectMode": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Expansion": {
+          "Solder Mask Expansion": {
+            "solderMaskExpansion": {
+              "editName": "solderMaskExpansion",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "padToplayerExpansion": 0.0508,
+                "padBottomlayerExpansion": 0.0508,
+                "viaToplayerExpansion": -25.4,
+                "viaBottomlayerExpansion": -25.4,
+                "testPointToplayerExpansion": 0.0508,
+                "testPointBottomlayerExpansion": 0.0508
+              }
+            }
+          },
+          "Paste Mask Expansion": {
+            "pasteMaskExpansion": {
+              "editName": "pasteMaskExpansion",
+              "unit": "mm",
+              "isSetDefault": true,
+              "form": {
+                "padToplayerExpansion": 0,
+                "padBottomlayerExpansion": 0,
+                "testPointToplayerExpansion": -25.4,
+                "testPointBottomlayerExpansion": -25.4
+              }
+            }
+          }
+        },
+        "Copper Analysis": {
+          "Acute Angle": [],
+          "Hole Falls on Pad": [],
+          "Bare Track Ends": [],
+          "Pad Hole Ring": [],
+          "Track Neckdown": [],
+          "Short Circuit Prompt": [],
+          "Minimum Copper Width": []
+        },
+        "Drill Hole Analysis": {
+          "No Connected Vias": [],
+          "Hole Size": [],
+          "NPTH to Copper": []
+        },
+        "Silkscreen Analysis": {
+          "Silkscreen to Pad": [],
+          "Silkscreen to Hole": [],
+          "Silkscreen Line Width": []
+        },
+        "Solder Mask Analysis": {
+          "Solder Mask Bridge": [],
+          "SMask Opening Copper": [],
+          "Pad Negative Opening": []
+        }
+      },
+      "name": "JLCPCB Capability(Two Layers Board)"
+    }
+  },
+  "logs": [],
+  "durationMs": 31
+}

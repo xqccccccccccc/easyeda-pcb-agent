@@ -1,0 +1,21 @@
+{
+  "name": "@local/dsh-autonomous-guard",
+  "description": "/pcb autonomous guard: objects at the turn-stop boundary when the agent ends a /pcb run with a question, steers it back, and forces continuation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml"
+  ],
+  "dependencies": {
+    "@deepseek-ai/dsh-llm": "0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

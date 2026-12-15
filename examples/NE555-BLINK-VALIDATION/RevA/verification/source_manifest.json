@@ -1,0 +1,21 @@
+{
+  "version": "RevA",
+  "files": {
+    "source/NE555-BLINK-VALIDATION_RevA.eprj3": {
+      "bytes": 2369,
+      "sha256": "0e219d1112f4dc99239f79507cb8d6ca03797ef3d7218ba937d58f74c66a9776"
+    },
+    "source/pcb/PCB1.epcb2": {
+      "bytes": 266336,
+      "sha256": "4342793b97a57e04944a12d049255f08a04c41b8ff70498dc416cee0f15e1aa8"
+    },
+    "source/sch/Schematic1/P1.esch2": {
+      "bytes": 325850,
+      "sha256": "5a361559fb86d6a58ad8c7d28da387b50a46834f3b8de047f39274b7fdf45073"
+    },
+    "source/sch/Schematic1/Schematic1.ecfg": {
+      "bytes": 308,
+      "sha256": "e795ce55827f20248f5ba60dba6fe95588deac13eb4de2bf9c07b7ed981433dc"
+    }
+  }
+}

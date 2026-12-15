@@ -1,0 +1,21 @@
+{
+  "project": "NE555-BLINK-VALIDATION",
+  "version": "RevA",
+  "components": {
+    "J1": {"mpn": "WJ301V-5.0-02P-12-00A", "lcsc": "C8475", "package": "插件,P=5mm", "pins": {"1": "+5V", "2": "GND"}},
+    "U1": {"mpn": "NE555P", "lcsc": "C46749", "package": "DIP-8", "pins": {"1": "GND", "2": "TIMING", "3": "OUT", "4": "+5V", "5": "CONT", "6": "TIMING", "7": "DISCH", "8": "+5V"}},
+    "R1": {"mpn": "TNPW080510K0BEEN", "lcsc": "C844462", "package": "0805", "value": "10k 0.1%", "pins": {"1": "+5V", "2": "DISCH"}},
+    "R2": {"mpn": "AF0805FR-07100KL", "lcsc": "C192905", "package": "0805", "value": "100k 1%", "pins": {"1": "DISCH", "2": "TIMING"}},
+    "R3": {"mpn": "RC0805FR-07560RL", "lcsc": "C114536", "package": "0805", "value": "560R 1%", "pins": {"1": "OUT", "2": "LED_A"}},
+    "C1": {"mpn": "TCC0805X5R106K160FT", "lcsc": "C380332", "package": "0805", "value": "10uF 16V X5R", "pins": {"1": "TIMING", "2": "GND"}},
+    "C2": {"mpn": "C2012X7R2A104M125AE", "lcsc": "C3909697", "package": "0805", "value": "100nF 100V X7R", "pins": {"1": "+5V", "2": "GND"}},
+    "C3": {"mpn": "C2012C0G2A103J125AA", "lcsc": "C2182141", "package": "0805", "value": "10nF 100V C0G", "pins": {"1": "CONT", "2": "GND"}},
+    "D1": {"mpn": "333-2SDRD/S530-A3-L", "lcsc": "C409526", "package": "插件,D=5mm", "pins": {"1": "GND", "2": "LED_A"}},
+    "TP1": {"mpn": "5017", "lcsc": "C238130", "package": "TEST-SMD_L2.7-W1.0", "value": "+5V test point", "pins": {"1": "+5V"}},
+    "TP2": {"mpn": "5017", "lcsc": "C238130", "package": "TEST-SMD_L2.7-W1.0", "value": "GND test point", "pins": {"1": "GND"}},
+    "TP3": {"mpn": "5017", "lcsc": "C238130", "package": "TEST-SMD_L2.7-W1.0", "value": "OUT test point", "pins": {"1": "OUT"}},
+    "TP4": {"mpn": "5017", "lcsc": "C238130", "package": "TEST-SMD_L2.7-W1.0", "value": "TIMING test point", "pins": {"1": "TIMING"}}
+  },
+  "expected_counts": {"components": 13, "pins": 28, "nets": 7},
+  "manufacturing": {"board_width_mm": 30, "board_height_mm": 25, "layers": 2, "copper_oz": 1, "signal_trace_mm": 0.25, "power_trace_mm": 0.5, "min_clearance_mm": 0.25, "mounting_holes": {"count": 2, "diameter_mm": 2.5, "plated": false}}
+}

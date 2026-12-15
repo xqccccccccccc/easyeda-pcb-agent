@@ -1,0 +1,92 @@
+{
+  "version": "RevA",
+  "projectId": "60b2adb8e3ddc0a9c185985630952d83d71c2e4356f9f3b9f70db61dba622efb",
+  "components": {
+    "J1": {
+      "pins": {
+        "1": "+5V",
+        "2": "GND"
+      }
+    },
+    "U1": {
+      "pins": {
+        "1": "GND",
+        "2": "TIMING",
+        "3": "OUT",
+        "4": "+5V",
+        "5": "CONT",
+        "6": "TIMING",
+        "7": "DISCH",
+        "8": "+5V"
+      }
+    },
+    "R1": {
+      "pins": {
+        "1": "+5V",
+        "2": "DISCH"
+      }
+    },
+    "R2": {
+      "pins": {
+        "1": "DISCH",
+        "2": "TIMING"
+      }
+    },
+    "R3": {
+      "pins": {
+        "1": "OUT",
+        "2": "LED_A"
+      }
+    },
+    "C1": {
+      "pins": {
+        "1": "TIMING",
+        "2": "GND"
+      }
+    },
+    "C2": {
+      "pins": {
+        "1": "+5V",
+        "2": "GND"
+      }
+    },
+    "C3": {
+      "pins": {
+        "1": "CONT",
+        "2": "GND"
+      }
+    },
+    "D1": {
+      "pins": {
+        "1": "GND",
+        "2": "LED_A"
+      }
+    },
+    "TP1": {
+      "pins": {
+        "1": "+5V"
+      }
+    },
+    "TP2": {
+      "pins": {
+        "1": "GND"
+      }
+    },
+    "TP3": {
+      "pins": {
+        "1": "OUT"
+      }
+    },
+    "TP4": {
+      "pins": {
+        "1": "TIMING"
+      }
+    }
+  },
+  "erc": {
+    "state": "passed",
+    "errors": [],
+    "warnings": []
+  },
+  "source": "schematic_netlist_jlc.json + schematic_raw_audit.json"
+}

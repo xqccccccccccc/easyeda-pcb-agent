@@ -1,0 +1,14 @@
+﻿Designators,Quantity,Value,Manufacturer,MPN,LCSC,Footprint,Datasheet
+J1,1,1x2P 5mm 直插 排数:1 每排P数:2,KANGNEX(康奈克斯电气),WJ301V-5.0-02P-12-00A,C8475,CONN-TH_2P-P5.00_WJ301V-5.00-2P,https://item.szlcsc.com/datasheet/WJ301V-5.0-02P-12-00A/8969.html
+U1,1,555精密定时器,TI(德州仪器),NE555P,C46749,DIP-8_L9.8-W6.6-P2.54-LS7.6-BL,https://www.ti.com/cn/lit/ds/symlink/ne555.pdf
+R1,1,10k 0.1%,VISHAY(威世),TNPW080510K0BEEN,C844462,R0805,https://item.szlcsc.com/datasheet/TNPW080510K0BEEN/904036.html
+R2,1,100k 1%,YAGEO(国巨),AF0805FR-07100KL,C192905,R0805,https://item.szlcsc.com/datasheet/AF0805FR-07100KL/225865.html
+R3,1,560R 1%,YAGEO(国巨),RC0805FR-07560RL,C114536,R0805,https://item.szlcsc.com/datasheet/RC0805FR-07560RL/115780.html
+C1,1,10uF 16V X5R,CCTC(三环),TCC0805X5R106K160FT,C380332,C0805,https://item.szlcsc.com/datasheet/TCC0805X5R106K160FT/352737.html
+C2,1,100nF 100V X7R,TDK,C2012X7R2A104M125AE,C3909697,C0805,https://atta.szlcsc.com/upload/public/pdf/source/20230606/B9E1D4FA5049A6C4984F2DC41D008D88.pdf
+C3,1,10nF 100V C0G,TDK,C2012C0G2A103J125AA,C2182141,C0805,https://atta.szlcsc.com/upload/public/pdf/source/20210429/A277D550B3DDA1CC7810F9A9AD568276.pdf
+D1,1,红灯,EVERLIGHT(亿光),333-2SDRD/S530-A3-L,C409526,LED-TH_BD5.9-P2.54-RD,
+TP1,1,+5V test point,Keystone,5017,C238130,TEST-SMD_L2.7-W1.0,https://item.szlcsc.com/datasheet/5017/237378.html
+TP2,1,GND test point,Keystone,5017,C238130,TEST-SMD_L2.7-W1.0,https://item.szlcsc.com/datasheet/5017/237378.html
+TP3,1,OUT test point,Keystone,5017,C238130,TEST-SMD_L2.7-W1.0,https://item.szlcsc.com/datasheet/5017/237378.html
+TP4,1,TIMING test point,Keystone,5017,C238130,TEST-SMD_L2.7-W1.0,https://item.szlcsc.com/datasheet/5017/237378.html

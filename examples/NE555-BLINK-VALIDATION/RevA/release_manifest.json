@@ -1,0 +1,31 @@
+{
+  "project": "NE555-BLINK-VALIDATION",
+  "version": "RevA",
+  "design_intent": "design_intent.json",
+  "required_docs": [
+    "01_设计规格.md",
+    "02_设计依据.md",
+    "03_设计计算.md",
+    "04_验证报告.md",
+    "verification/delivery_reopen.json",
+    "BOM.csv",
+    "verification/pin_footprint_audit.csv",
+    "verification/gerber_audit.json"
+  ],
+  "audits": {
+    "schematic": "verification/schematic.json",
+    "pcb": "verification/pcb.json",
+    "drc": "verification/drc.json"
+  },
+  "gerber_dir": "gerber",
+  "required_artifacts": [
+    "source/NE555-BLINK-VALIDATION_RevA.eprj3",
+    "source/pcb/PCB1.epcb2",
+    "source/sch/Schematic1/Schematic1.ecfg",
+    "source/sch/Schematic1/P1.esch2",
+    "verification/source_manifest.json",
+    "NE555-BLINK-VALIDATION_RevA_Gerber.zip",
+    "NE555-BLINK-VALIDATION_RevA_EDA_BOM.xlsx",
+    "NE555-BLINK-VALIDATION_RevA_PickPlace.xlsx"
+  ]
+}

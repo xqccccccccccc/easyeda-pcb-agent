@@ -1,0 +1,95 @@
+{
+  "project": "NE555-BLINK-VALIDATION",
+  "version": "RevA",
+  "status": "READY_FOR_PROTOTYPE",
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "schematic": {
+      "expected_components": 13,
+      "actual_components": 13,
+      "expected_pins": 28,
+      "actual_pins": 28
+    },
+    "pcb": {
+      "expected_components": 13,
+      "actual_components": 13,
+      "expected_pins": 28,
+      "actual_pins": 28
+    },
+    "copper": {
+      "method": "eda_drc_and_copper_graph",
+      "unconnected": 0,
+      "shorts": 0,
+      "tracks": 99,
+      "vias": 8,
+      "nets": {
+        "+5V": {
+          "pads": 6,
+          "trackSegments": 24,
+          "vias": 0,
+          "padCopperComponents": 1,
+          "unconnectedGroups": 0
+        },
+        "CONT": {
+          "pads": 2,
+          "trackSegments": 4,
+          "vias": 0,
+          "padCopperComponents": 1,
+          "unconnectedGroups": 0
+        },
+        "DISCH": {
+          "pads": 3,
+          "trackSegments": 9,
+          "vias": 1,
+          "padCopperComponents": 1,
+          "unconnectedGroups": 0
+        },
+        "GND": {
+          "pads": 7,
+          "trackSegments": 26,
+          "vias": 2,
+          "padCopperComponents": 1,
+          "unconnectedGroups": 0
+        },
+        "LED_A": {
+          "pads": 2,
+          "trackSegments": 6,
+          "vias": 1,
+          "padCopperComponents": 1,
+          "unconnectedGroups": 0
+        },
+        "OUT": {
+          "pads": 3,
+          "trackSegments": 8,
+          "vias": 1,
+          "padCopperComponents": 1,
+          "unconnectedGroups": 0
+        },
+        "TIMING": {
+          "pads": 5,
+          "trackSegments": 22,
+          "vias": 3,
+          "padCopperComponents": 1,
+          "unconnectedGroups": 0
+        }
+      }
+    },
+    "gerber_extensions": [
+      "DRL",
+      "GBL",
+      "GBO",
+      "GBS",
+      "GDD",
+      "GDL",
+      "GKO",
+      "GTL",
+      "GTO",
+      "GTP",
+      "GTS",
+      "TXT"
+    ]
+  },
+  "physical_test": "NOT_EXECUTED"
+}

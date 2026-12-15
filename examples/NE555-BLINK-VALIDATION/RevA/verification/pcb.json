@@ -1,0 +1,207 @@
+{
+  "version": "RevA",
+  "components": {
+    "C1": {
+      "pins": {
+        "2": "GND",
+        "1": "TIMING"
+      }
+    },
+    "C2": {
+      "pins": {
+        "2": "GND",
+        "1": "+5V"
+      }
+    },
+    "C3": {
+      "pins": {
+        "2": "GND",
+        "1": "CONT"
+      }
+    },
+    "D1": {
+      "pins": {
+        "1": "GND",
+        "2": "LED_A"
+      }
+    },
+    "J1": {
+      "pins": {
+        "1": "+5V",
+        "2": "GND"
+      }
+    },
+    "R1": {
+      "pins": {
+        "2": "DISCH",
+        "1": "+5V"
+      }
+    },
+    "R2": {
+      "pins": {
+        "2": "TIMING",
+        "1": "DISCH"
+      }
+    },
+    "R3": {
+      "pins": {
+        "2": "LED_A",
+        "1": "OUT"
+      }
+    },
+    "TP1": {
+      "pins": {
+        "1": "+5V"
+      }
+    },
+    "TP2": {
+      "pins": {
+        "1": "GND"
+      }
+    },
+    "TP3": {
+      "pins": {
+        "1": "OUT"
+      }
+    },
+    "TP4": {
+      "pins": {
+        "1": "TIMING"
+      }
+    },
+    "U1": {
+      "pins": {
+        "1": "GND",
+        "2": "TIMING",
+        "3": "OUT",
+        "4": "+5V",
+        "8": "+5V",
+        "7": "DISCH",
+        "6": "TIMING",
+        "5": "CONT"
+      }
+    }
+  },
+  "copper_connectivity": {
+    "method": "eda_drc_and_copper_graph",
+    "unconnected": 0,
+    "shorts": 0,
+    "tracks": 99,
+    "vias": 8,
+    "nets": {
+      "+5V": {
+        "pads": 6,
+        "trackSegments": 24,
+        "vias": 0,
+        "padCopperComponents": 1,
+        "unconnectedGroups": 0
+      },
+      "CONT": {
+        "pads": 2,
+        "trackSegments": 4,
+        "vias": 0,
+        "padCopperComponents": 1,
+        "unconnectedGroups": 0
+      },
+      "DISCH": {
+        "pads": 3,
+        "trackSegments": 9,
+        "vias": 1,
+        "padCopperComponents": 1,
+        "unconnectedGroups": 0
+      },
+      "GND": {
+        "pads": 7,
+        "trackSegments": 26,
+        "vias": 2,
+        "padCopperComponents": 1,
+        "unconnectedGroups": 0
+      },
+      "LED_A": {
+        "pads": 2,
+        "trackSegments": 6,
+        "vias": 1,
+        "padCopperComponents": 1,
+        "unconnectedGroups": 0
+      },
+      "OUT": {
+        "pads": 3,
+        "trackSegments": 8,
+        "vias": 1,
+        "padCopperComponents": 1,
+        "unconnectedGroups": 0
+      },
+      "TIMING": {
+        "pads": 5,
+        "trackSegments": 22,
+        "vias": 3,
+        "padCopperComponents": 1,
+        "unconnectedGroups": 0
+      }
+    }
+  },
+  "mechanical": {
+    "width_mm": 30.000000960000005,
+    "height_mm": 25.0000008,
+    "outline_closed": true,
+    "outline_points": [
+      [
+        1000.0,
+        1000.0
+      ],
+      [
+        1000.0,
+        1984.252
+      ],
+      [
+        2181.1024,
+        1984.252
+      ],
+      [
+        2181.1024,
+        1000.0
+      ],
+      [
+        1000.0,
+        1000.0
+      ]
+    ],
+    "mounting_holes": [
+      {
+        "number": "MH1",
+        "diameter_mm": 2.50000008,
+        "plated": false
+      },
+      {
+        "number": "MH2",
+        "diameter_mm": 2.50000008,
+        "plated": false
+      }
+    ]
+  },
+  "track_widths_mil": {
+    "+5V": [
+      10,
+      19.685
+    ],
+    "CONT": [
+      9.8425
+    ],
+    "DISCH": [
+      9.8425
+    ],
+    "GND": [
+      19.685
+    ],
+    "LED_A": [
+      9.8425
+    ],
+    "OUT": [
+      9.8425
+    ],
+    "TIMING": [
+      9.8425
+    ]
+  },
+  "source": "pcb_raw_audit.json; geometry graph independent of PAD_NET adjacency claims"
+}
